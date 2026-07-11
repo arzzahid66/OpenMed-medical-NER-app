@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#2e7d6f"
+base = "light"
+
+[server]
+# Uploaded/typed clinical text can be a little large; keep a sane limit.
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
